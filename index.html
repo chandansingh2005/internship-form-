@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intership Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Google Intership Form</h2>
+    <form action="#" method="get">
+    <div class="form-control">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter Your name" required>
+    </div>
+    <div class="form-control">
+        <label for="Email">Email</label>
+        <input type="email" id="email" placeholder="Enter Your Email" required>
+    </div>
+    <div class="form-control">
+        <label for="Age">Age</label>
+        <input type="number" id="Age" placeholder="Enter Your Age" required>
+    </div>
+    <div class="form-control">
+        <label for="city">Preferred City of Work</label>
+        <select name="city" id="city">
+            <option value="Selected">Selected</option Selected>
+                <option value="Noida">Noida</option>
+                <option value="Delhi">Delhi</option>
+        </select>
+    </div>
+    <div class="form-control">
+        <label for="role">Choose Your Role</label>
+        <select name="city" id="city">
+            <option value="Fronted">Fronted</option >
+                <option value="Backend">Backend</option>
+                <option value="Full stack">Full Stack</option>
+        </select>
+    </div>
+    <div class="form-control">
+        <label for="Friends">Would you recommend this internship to friends?</label>
+            <input type="radio" id="recomment-1" name="recommend">Yes
+            <input type="radio" id="recomment-2" name="recommend">No
+            <input type="radio" id="recomment-1" name="recommend">Maybe
+    </div>
+    <div class="form-control">
+        <label for="language">How many language Do you know</label>
+        <label for="inp-1">
+            <input type="checkbox" name="inp">Java
+        </label>
+        <label for="inp-2">
+            <input type="checkbox" name="inp">C++
+        </label>
+        <label for="inp-3">
+            <input type="checkbox" name="inp">Python
+        </label>
+        <label for="inp-4">
+            <input type="checkbox" name="inp">JavaScript
+        </label>
+        <label for="inp-5">
+            <input type="checkbox" name="inp">C#
+        </label>
+        <label for="Feedback">Please Fill the Feedback Form</label>
+    </div>
+    <div class="form-control">
+        <textarea name="Feedback" id="Feedback">Enter the Feedback </textarea>
+    </div>
+    <!-- buttom -->
+     <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>
